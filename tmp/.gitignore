@@ -1,0 +1,3 @@
+# Scratch space for unpacked .skill/.zip bundles. Keep the dir, ignore contents.
+*
+!.gitignore
